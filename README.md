@@ -1,2 +1,2 @@
 # krishi-iq
-SIH project by AgriXploders
+SIH project by Team AgriXploders
